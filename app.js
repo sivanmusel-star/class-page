@@ -19,3 +19,5 @@ fetch("cards.json", { cache: "no-store" })
   .catch(() => {
     document.getElementById("count").textContent = "לא הצלחנו לטעון את הכרטיסים.";
   });
+
+API_KEY="demo-fake-key-123"
